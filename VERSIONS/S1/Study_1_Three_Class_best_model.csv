@@ -1,0 +1,2 @@
+Study,Best model,Holdout accuracy,Balanced accuracy,Macro F1,ROC-AUC
+Study 1 — Three-class classification,Gradient Boosting,0.7966101694915254,0.7979125466930346,0.7957411108643621,0.9277942355178128
